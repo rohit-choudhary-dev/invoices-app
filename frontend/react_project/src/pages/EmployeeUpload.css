@@ -1,0 +1,217 @@
+.employee-dashboard {
+  min-height: 100vh;
+  background: #eef2f7;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.dashboard-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.dashboard-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1e293b;
+  text-align: center;
+  margin: 0;
+}
+
+.dashboard-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin: 8px 0 30px;
+  font-size: 16px;
+}
+
+.upload-card,
+.invoice-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+  text-align: left;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: #f8fafc;
+  color: #000000;
+  -webkit-text-fill-color: #000000;
+  caret-color: #000000;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.form-input::placeholder {
+  color: #6b7280;
+  -webkit-text-fill-color: #6b7280;
+}
+
+.form-input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+}
+
+.file-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.file-label {
+  font-weight: 600;
+  color: #334155;
+  font-size: 15px;
+  text-align: left;
+}
+
+.upload-btn {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+.cancel-btn {
+  background: #64748b;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empty-text {
+  color: #94a3b8;
+  text-align: center;
+  padding: 20px;
+}
+
+.invoice-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  background: #f8fafc;
+}
+
+.invoice-name {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 16px;
+  margin: 0 0 5px;
+  text-align: left;
+}
+
+.invoice-detail {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+  text-align: left;
+}
+
+.invoice-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-send {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-send:hover {
+  background: #15803d;
+}
+
+.btn-sent {
+  background: #cbd5e1;
+  color: #64748b;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: not-allowed;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-edit {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-edit:hover {
+  background: #d97706;
+}
+
+.btn-delete {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+}
+
+.btn-edit:disabled,
+.btn-delete:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}

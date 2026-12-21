@@ -1,0 +1,84 @@
+.join-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+
+.join-left {
+    flex: 1;
+    background: #0A1E5C;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.join-left h1 {
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.join-left h1 span {
+    color: #4f7cff;
+}
+
+.join-left p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.join-right {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: white;
+}
+
+.join-right h2 {
+    margin-bottom: 20px;
+    color: #111;
+    font-size: 24px;
+}
+
+.join-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 400px;
+}
+
+.join-right label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #111;
+}
+
+.join-right input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: #f9f9f9 !important;
+    color: black !important;
+}
+
+.join-right input:focus {
+    border-color: #2563eb;
+    background: white !important;
+}
+
+.join-btn {
+    background: #2563eb;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
