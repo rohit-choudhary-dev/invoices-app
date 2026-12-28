@@ -165,11 +165,7 @@ cloudinary.config(
     api_secret=os.getenv("CLOUDINARY_API_SECRET"),
     secure=True,
 )
-CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': 'dneswwdc',
-    'API_KEY': '236447199621583',
-    'API_SECRET': 'aZon4kDuWn3hEigZ3uR3sS5zQFE',
-}
+
 STORAGES = {
     "default": {
         "BACKEND": "cloudinary_storage.storage.MediaCloudinaryStorage"
