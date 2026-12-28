@@ -166,12 +166,14 @@ cloudinary.config(
     secure=True,
 )
 
+STATICFILES_STORAGE = 'cloudinary_storage.storage.StaticCloudinaryStorage'
+
 STORAGES = {
-    "default": {
-        "BACKEND": "cloudinary_storage.storage.MediaCloudinaryStorage"
+    'default': {
+        'BACKEND': 'cloudinary_storage.storage.MediaCloudinaryStorage',
     },
-    "staticfiles": {
-        "BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"
+    'staticfiles': {
+        'BACKEND': 'cloudinary_storage.storage.StaticCloudinaryStorage',
     },
 }
 
