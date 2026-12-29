@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Signup.css";
 
-const API = "http://localhost:8000/api/companies";
+const API = "https://invoices-backend-6gxc.onrender.com/api/companies";
 
 export default function Signup() {
     const navigate = useNavigate();
