@@ -150,8 +150,10 @@ STATIC_ROOT = BASE_DIR / "staticfiles"
 #     },
 # }
 
-# Email Settings - Sabse Neeche Paste Kar De
-EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+# Email Settings - 
+EMAIL_BACKEND = "config.brevo_backend.BrevoEmailBackend"
+# EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+BREVO_API_KEY = os.getenv("BREVO_API_KEY", "")
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True

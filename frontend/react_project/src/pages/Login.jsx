@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Login.css";
 
-const API = "https://invoices-backend-6gxc.onrender.com/api/companies/auth/";
+const API = `${import.meta.env.VITE_API_URL}/api/companies/auth/`;
 
 export default function Login() {
     const navigate = useNavigate();
