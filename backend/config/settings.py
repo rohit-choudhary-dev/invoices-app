@@ -178,3 +178,4 @@ STORAGES = {
 }
 
 STATIC_URL='/static/'
+WHITENOISE_USE_FINDERS = True
